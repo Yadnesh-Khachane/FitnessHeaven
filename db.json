@@ -1,0 +1,186 @@
+{
+  "workouts": [
+    {
+      "id": "1",
+      "title": "Full Body Inferno",
+      "description": "A high-intensity full body workout to burn fat and build muscle.",
+      "category": "HIIT",
+      "duration": 45,
+      "calories": 500,
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80",
+      "exercises": [
+        {
+          "name": "Burpees",
+          "durationOrReps": "45 seconds",
+          "description": "Full body plyometric movement starting from a standing position, dropping into a pushup, and explosively jumping up."
+        },
+        {
+          "name": "Mountain Climbers",
+          "durationOrReps": "60 seconds",
+          "description": "High tempo knee drives from a plank position to target the core and cardiovascular system."
+        },
+        {
+          "name": "Kettlebell Swings",
+          "durationOrReps": "20 reps",
+          "description": "Explosive hip hinge movement focusing on the posterior chain."
+        },
+        {
+          "name": "Box Jumps",
+          "durationOrReps": "15 reps",
+          "description": "Explosive jump onto a 20-24 inch box, landing softly and stepping down."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Zen Yoga Flow",
+      "description": "Connect your mind and body with this relaxing yoga sequence.",
+      "category": "Yoga",
+      "duration": 60,
+      "calories": 200,
+      "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80",
+      "exercises": [
+        {
+          "name": "Downward Dog",
+          "durationOrReps": "2 mins",
+          "description": "Inverted V-shape pose stretching the hamstrings, calves, and shoulders."
+        },
+        {
+          "name": "Warrior II",
+          "durationOrReps": "1 min per side",
+          "description": "Standing lunge pose opening the hips and strengthening the legs."
+        },
+        {
+          "name": "Child's Pose",
+          "durationOrReps": "3 mins",
+          "description": "Resting pose kneeling on the floor, stretching the lower back and shoulders."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Power Lifting basics",
+      "description": "Master the fundamental lifts: Squat, Bench, and Deadlift.",
+      "category": "Strength",
+      "duration": 50,
+      "calories": 350,
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",
+      "exercises": [
+        {
+          "name": "Barbell Back Squat",
+          "durationOrReps": "5 sets of 5 reps",
+          "description": "Compound lower body exercise placing the barbell across the upper back and descending until hips are below knees."
+        },
+        {
+          "name": "Bench Press",
+          "durationOrReps": "5 sets of 5 reps",
+          "description": "Upper body pressing movement performed lying on a bench, lowering the barbell to the chest."
+        },
+        {
+          "name": "Deadlift",
+          "durationOrReps": "5 sets of 3 reps",
+          "description": "Pulling a loaded barbell off the floor utilizing the hips, hamstrings, and lower back."
+        }
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "1",
+      "name": "Alex Rivera",
+      "specialty": "Bodybuilding & Nutrition",
+      "bio": "Professional athlete with 10+ years of experience in transformation and macro-tracking.",
+      "image": "https://images.unsplash.com/photo-1567013127542-490d757e51fe?w=400&q=80"
+    },
+    {
+      "id": "2",
+      "name": "Sarah Chen",
+      "specialty": "Yoga & Mindfulness",
+      "bio": "Helping you find balance through movement, breathwork, and meditation practices.",
+      "image": "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&q=80"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "user@demo.com",
+      "name": "Demo User",
+      "role": "user",
+      "plan": "Pro"
+    },
+    {
+      "id": "2",
+      "email": "trainer@demo.com",
+      "name": "Alex Rivera",
+      "role": "trainer",
+      "plan": "Staff"
+    },
+    {
+      "id": "3",
+      "email": "admin@demo.com",
+      "name": "System Admin",
+      "role": "admin",
+      "plan": "System"
+    },
+    {
+      "email": "doozen12@gmail.com",
+      "name": "Yadnesh",
+      "role": "user",
+      "verified": true,
+      "id": "SvUkBADh-FQ"
+    }
+  ],
+  "feed": [
+    {
+      "id": "1",
+      "userId": "1",
+      "authorName": "Demo User",
+      "authorImage": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=150&q=80",
+      "content": "Just crushed the Full Body Inferno workout! Feeling absolutely wiped but amazing. 💪⚡",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80",
+      "likes": 24,
+      "comments": 5,
+      "time": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "authorName": "Alex Rivera",
+      "authorImage": "https://images.unsplash.com/photo-1567013127542-490d757e51fe?w=400&q=80",
+      "content": "Client spotlight! Crazy proud of the progress we're making in the 1-on-1 sessions. Keep pushing everyone!",
+      "likes": 112,
+      "comments": 18,
+      "time": "5 hours ago",
+      "isTrainer": true
+    }
+  ],
+  "nutrition": [
+    {
+      "id": "1",
+      "userId": "1",
+      "date": "2023-11-20",
+      "protein": 140,
+      "carbs": 210,
+      "fats": 65,
+      "calories": 1985,
+      "waterOunces": 80
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Whey Protein Isolate - Chocolate",
+      "price": 49.99,
+      "category": "Supplements",
+      "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=800&q=80"
+    },
+    {
+      "id": "2",
+      "name": "Premium Lifting Belt",
+      "price": 34.99,
+      "category": "Gear",
+      "image": "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=800&q=80"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
